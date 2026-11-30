@@ -1,0 +1,6 @@
+# repo.xml of each plugin, merged into repo.xml by tools/merge.py
+https://nas963.github.io/lyrion-waveform/repo.xml
+https://nas963.github.io/lyrion-vumeter/repo.xml
+https://nas963.github.io/lyrion-cast-nowplaying/repo.xml
+https://nas963.github.io/lyrion-cd-plugin/repo.xml
+https://nas963.github.io/lyrion-unified-music/repo.xml

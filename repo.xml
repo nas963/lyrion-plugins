@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extensions>
+  <details>
+    <title lang="EN">nas963 plugins</title>
+  </details>
+  <plugins>
+    <plugin name="AudioCD" version="1.6.2" minTarget="8.0" maxTarget="*">
+      <title lang="EN">Audio CD</title>
+      <title lang="SR">Audio CD</title>
+      <desc lang="EN">Play and rip audio CDs from the server's optical drive.</desc>
+      <desc lang="SR">Slušanje i rip audio CD-ova iz optičkog drajva servera.</desc>
+      <creator>nas963</creator>
+      <category>tools</category>
+      <link>https://github.com/nas963/lyrion-cd-plugin</link>
+      <url>https://github.com/nas963/lyrion-cd-plugin/releases/download/v1.6.2/AudioCD-1.6.2.zip</url>
+      <sha>06c9590188e6a86af5647479f6acc1dca15ba617</sha>
+    </plugin>
+    <plugin name="CastNowPlaying" version="0.7.3" minTarget="8.0" maxTarget="*">
+      <title lang="EN">Cast Now Playing</title>
+      <title lang="SR">Cast Now Playing</title>
+      <desc lang="EN">Shows the now playing screen (cover, title, artist, album, progress) on Chromecast and Google Cast TVs.</desc>
+      <desc lang="SR">Prikazuje ekran sa pesmom koja svira (omot, naslov, izvođač, album, napredak) na Chromecast i Google Cast televizorima.</desc>
+      <creator>nas963</creator>
+      <category>information</category>
+      <link>https://github.com/nas963/lyrion-cast-nowplaying</link>
+      <url>https://github.com/nas963/lyrion-cast-nowplaying/releases/download/v0.7.3/CastNowPlaying-0.7.3.zip</url>
+      <sha>449d0c256eff1f02c18df91bf61241c42a445941</sha>
+    </plugin>
+    <plugin name="UnifiedMusic" version="1.2.14" minTarget="8.0" maxTarget="*">
+      <title lang="EN">Unified Music</title>
+      <desc lang="EN">Unified search and daily mixes across the local library, Qobuz and TIDAL.</desc>
+      <creator>nas963</creator>
+      <category>musicservices</category>
+      <link>https://github.com/nas963/lyrion-unified-music</link>
+      <url>https://github.com/nas963/lyrion-unified-music/releases/download/v1.2.14/UnifiedMusic-1.2.14.zip</url>
+      <sha>68b5142493baa674eb38697891667cf13f1b61e4</sha>
+    </plugin>
+    <plugin name="VUMeter" version="0.2.1" minTarget="8.0" maxTarget="*">
+      <title lang="EN">VU Meter</title>
+      <title lang="SR">VU metar</title>
+      <desc lang="EN">VU meters for players running on this server (squeezelite), for every source: CD, library, Qobuz, TIDAL, radio. Shown in Material Skin and on the TV (Cast Now Playing), as analog needles or bars. Also records the waveform of streamed tracks for the Waveform plugin.</desc>
+      <desc lang="SR">VU metar za plejere koji rade na ovom serveru (squeezelite), za svaki izvor: CD, biblioteka, Qobuz, TIDAL, radio. Prikazuje se u Material Skin-u i na TV-u (Cast Now Playing), kao analogne kazaljke ili trake. Usput snima talasni oblik pesama sa strimova za plugin Waveform.</desc>
+      <creator>nas963</creator>
+      <category>tools</category>
+      <link>https://github.com/nas963/lyrion-vumeter</link>
+      <url>https://github.com/nas963/lyrion-vumeter/releases/download/v0.2.1/VUMeter-0.2.1.zip</url>
+      <sha>895443d11397fa4bc4679927d036d5e3b92591fe</sha>
+    </plugin>
+    <plugin name="Waveform" version="0.6.0" minTarget="8.0" maxTarget="*">
+      <title lang="EN">Waveform</title>
+      <title lang="SR">Talasni oblik</title>
+      <desc lang="EN">Computes the waveform and the dynamic range (DR) of every track in the local library in the background (like Roon), so players and screens can show them as soon as a track starts.</desc>
+      <desc lang="SR">U pozadini računa talasni oblik i dinamički opseg (DR) svake pesme iz lokalne biblioteke (kao Roon), da bi plejeri i ekrani mogli da ih prikažu čim pesma krene.</desc>
+      <creator>nas963</creator>
+      <category>tools</category>
+      <link>https://github.com/nas963/lyrion-waveform</link>
+      <url>https://github.com/nas963/lyrion-waveform/releases/download/v0.6.0/Waveform-0.6.0.zip</url>
+      <sha>7aa38a38791aab79ed41ac98109c4726734b1bf4</sha>
+    </plugin>
+  </plugins>
+</extensions>
