@@ -4,7 +4,7 @@
     <title lang="EN">nas963 plugins</title>
   </details>
   <plugins>
-    <plugin name="AudioCD" version="1.6.3" minTarget="8.0" maxTarget="*">
+    <plugin name="AudioCD" version="1.6.3" target="unix" minTarget="8.0" maxTarget="*">
       <title lang="EN">Audio CD</title>
       <title lang="SR">Audio CD</title>
       <desc lang="EN">Play and rip audio CDs from the server's optical drive.</desc>
@@ -26,16 +26,16 @@
       <url>https://github.com/nas963/lyrion-cast-nowplaying/releases/download/v0.7.4/CastNowPlaying-0.7.4.zip</url>
       <sha>04f155651ddbbb1c8995d8a6a481f3f295574848</sha>
     </plugin>
-    <plugin name="UnifiedMusic" version="1.2.15" minTarget="8.0" maxTarget="*">
+    <plugin name="UnifiedMusic" version="1.2.16" minTarget="8.0" maxTarget="*">
       <title lang="EN">Unified Music</title>
       <desc lang="EN">Unified search and daily mixes across the local library, Qobuz and TIDAL.</desc>
       <creator>nas963</creator>
       <category>musicservices</category>
       <link>https://github.com/nas963/lyrion-unified-music</link>
-      <url>https://github.com/nas963/lyrion-unified-music/releases/download/v1.2.15/UnifiedMusic-1.2.15.zip</url>
-      <sha>143c4df61502f8ee035d8f7caa305560cbcc1c7a</sha>
+      <url>https://github.com/nas963/lyrion-unified-music/releases/download/v1.2.16/UnifiedMusic-1.2.16.zip</url>
+      <sha>b03fde6ff0b0e16f0c59d95c62fe281c81b60a61</sha>
     </plugin>
-    <plugin name="VUMeter" version="0.2.2" minTarget="8.0" maxTarget="*">
+    <plugin name="VUMeter" version="0.2.2" target="unix" minTarget="8.0" maxTarget="*">
       <title lang="EN">VU Meter</title>
       <title lang="SR">VU metar</title>
       <desc lang="EN">VU meters for players running on this server (squeezelite), for every source: CD, library, Qobuz, TIDAL, radio. Shown in Material Skin and on the TV (Cast Now Playing), as analog needles or bars. Also records the waveform of streamed tracks for the Waveform plugin.</desc>
@@ -46,7 +46,7 @@
       <url>https://github.com/nas963/lyrion-vumeter/releases/download/v0.2.2/VUMeter-0.2.2.zip</url>
       <sha>caddff80dc68afaee2ace7ff2c34a12027cb59c0</sha>
     </plugin>
-    <plugin name="Waveform" version="0.6.3" minTarget="8.0" maxTarget="*">
+    <plugin name="Waveform" version="0.6.4" target="unix|mac" minTarget="8.0" maxTarget="*">
       <title lang="EN">Waveform</title>
       <title lang="SR">Talasni oblik</title>
       <desc lang="EN">Computes the waveform and the dynamic range (DR) of every track in the local library in the background (like Roon), so players and screens can show them as soon as a track starts.</desc>
@@ -54,8 +54,8 @@
       <creator>nas963</creator>
       <category>tools</category>
       <link>https://github.com/nas963/lyrion-waveform</link>
-      <url>https://github.com/nas963/lyrion-waveform/releases/download/v0.6.3/Waveform-0.6.3.zip</url>
-      <sha>cd00f4563be00ac52807f4ff6fa1a07085597e08</sha>
+      <url>https://github.com/nas963/lyrion-waveform/releases/download/v0.6.4/Waveform-0.6.4.zip</url>
+      <sha>1945005a6c975616b441628f7a832dd47989dc65</sha>
     </plugin>
   </plugins>
 </extensions>
