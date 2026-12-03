@@ -4,3 +4,4 @@ https://nas963.github.io/lyrion-vumeter/repo.xml
 https://nas963.github.io/lyrion-cast-nowplaying/repo.xml
 https://nas963.github.io/lyrion-cd-plugin/repo.xml
 https://nas963.github.io/lyrion-unified-music/repo.xml
+https://nas963.github.io/lyrion-audioin-plugin/repo.xml
