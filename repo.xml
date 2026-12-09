@@ -4,7 +4,7 @@
     <title lang="EN">nas963 plugins</title>
   </details>
   <plugins>
-    <plugin name="AudioCD" version="1.7.6" target="unix" minTarget="8.0" maxTarget="*">
+    <plugin name="AudioCD" version="1.7.7" target="unix" minTarget="8.0" maxTarget="*">
       <title lang="EN">Audio CD</title>
       <title lang="SR">Audio CD</title>
       <desc lang="EN">Play and rip audio CDs from the server's optical drive.</desc>
@@ -12,10 +12,10 @@
       <creator>nas963</creator>
       <category>tools</category>
       <link>https://github.com/nas963/lyrion-cd-plugin</link>
-      <url>https://github.com/nas963/lyrion-cd-plugin/releases/download/v1.7.6/AudioCD-1.7.6.zip</url>
-      <sha>54db3763c34dd8ec4fb4fd551e774c83e9651dc4</sha>
+      <url>https://github.com/nas963/lyrion-cd-plugin/releases/download/v1.7.7/AudioCD-1.7.7.zip</url>
+      <sha>d4f85550085258d60d39c05a16d2123f5a7d2155</sha>
     </plugin>
-    <plugin name="AudioIn" version="0.1.8" target="unix" minTarget="8.0" maxTarget="*">
+    <plugin name="AudioIn" version="0.1.9" target="unix" minTarget="8.0" maxTarget="*">
       <title lang="EN">Audio In</title>
       <title lang="SR">Audio ulaz</title>
       <desc lang="EN">Listen to and record an analog source (turntable, cassette, tuner...) connected to the server's sound card.</desc>
@@ -23,8 +23,8 @@
       <creator>nas963</creator>
       <category>tools</category>
       <link>https://github.com/nas963/lyrion-audioin-plugin</link>
-      <url>https://github.com/nas963/lyrion-audioin-plugin/releases/download/v0.1.8/AudioIn-0.1.8.zip</url>
-      <sha>6e525815ff71faa81fe86e77c0737b0f7b69d383</sha>
+      <url>https://github.com/nas963/lyrion-audioin-plugin/releases/download/v0.1.9/AudioIn-0.1.9.zip</url>
+      <sha>0fac99a9746dfcfeebf62af6022e1ee4d02a9660</sha>
     </plugin>
     <plugin name="CastNowPlaying" version="0.7.5" minTarget="8.0" maxTarget="*">
       <title lang="EN">Cast Now Playing</title>
