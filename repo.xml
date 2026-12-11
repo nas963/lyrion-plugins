@@ -4,7 +4,7 @@
     <title lang="EN">nas963 plugins</title>
   </details>
   <plugins>
-    <plugin name="AudioCD" version="1.7.7" target="unix" minTarget="8.0" maxTarget="*">
+    <plugin name="AudioCD" version="1.7.10" target="unix" minTarget="8.0" maxTarget="*">
       <title lang="EN">Audio CD</title>
       <title lang="SR">Audio CD</title>
       <desc lang="EN">Play and rip audio CDs from the server's optical drive.</desc>
@@ -12,8 +12,8 @@
       <creator>nas963</creator>
       <category>tools</category>
       <link>https://github.com/nas963/lyrion-cd-plugin</link>
-      <url>https://github.com/nas963/lyrion-cd-plugin/releases/download/v1.7.7/AudioCD-1.7.7.zip</url>
-      <sha>d4f85550085258d60d39c05a16d2123f5a7d2155</sha>
+      <url>https://github.com/nas963/lyrion-cd-plugin/releases/download/v1.7.10/AudioCD-1.7.10.zip</url>
+      <sha>cb3292dee649f18ec4dd33a416395cc6a572f94a</sha>
     </plugin>
     <plugin name="AudioIn" version="0.1.9" target="unix" minTarget="8.0" maxTarget="*">
       <title lang="EN">Audio In</title>
@@ -57,7 +57,7 @@
       <url>https://github.com/nas963/lyrion-vumeter/releases/download/v0.2.4/VUMeter-0.2.4.zip</url>
       <sha>5fc0d9f470b04640784f747c6e05b59eeda4873b</sha>
     </plugin>
-    <plugin name="Waveform" version="0.6.9" target="unix|mac" minTarget="8.0" maxTarget="*">
+    <plugin name="Waveform" version="0.6.10" target="unix|mac" minTarget="8.0" maxTarget="*">
       <title lang="EN">Waveform</title>
       <title lang="SR">Talasni oblik</title>
       <desc lang="EN">Computes the waveform and the dynamic range (DR) of every track in the local library in the background (like Roon), so players and screens can show them as soon as a track starts.</desc>
@@ -65,8 +65,8 @@
       <creator>nas963</creator>
       <category>tools</category>
       <link>https://github.com/nas963/lyrion-waveform</link>
-      <url>https://github.com/nas963/lyrion-waveform/releases/download/v0.6.9/Waveform-0.6.9.zip</url>
-      <sha>f3face7a59df1df8bf1ade18d60743b5a6540f29</sha>
+      <url>https://github.com/nas963/lyrion-waveform/releases/download/v0.6.10/Waveform-0.6.10.zip</url>
+      <sha>b2f50f56a27fa2ff2541faf39f45b47e49028d88</sha>
     </plugin>
   </plugins>
 </extensions>
