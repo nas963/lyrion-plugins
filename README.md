@@ -15,6 +15,8 @@ A GitHub Action merges the `repo.xml` of each plugin (listed in `sources.txt`) e
 | [Cast Now Playing](https://github.com/nas963/lyrion-cast-nowplaying) | now playing screen on Chromecast / Google TV | [thread](https://forums.lyrion.org/forum/user-forums/3rd-party-software/1844528-announce-cast-now-playing-a-now-playing-screen-on-chromecast-google-tv) |
 | [AudioCD](https://github.com/nas963/lyrion-cd-plugin) | CD player and ripper (gapless RAM cache, cyanrip, AccurateRip) | [thread](https://forums.lyrion.org/forum/user-forums/3rd-party-software/1844534-announce-audiocd-cd-player-and-ripper-for-lms-gapless-cache-accuraterip) |
 | [Unified Music](https://github.com/nas963/lyrion-unified-music) | one search for local, Qobuz and TIDAL, daily AI mixes | [thread](https://forums.lyrion.org/forum/user-forums/3rd-party-software/1844539-announce-unified-music-one-search-for-local-qobuz-and-tidal-plus-daily-ai-mixes) |
+| [AudioIn](https://github.com/nas963/lyrion-audioin-plugin) | listen to and digitize vinyl and cassettes through a sound card on the server | [thread](https://forums.lyrion.org/forum/user-forums/3rd-party-software/1845126-announce-audioin-listen-to-and-digitize-vinyl-and-cassettes-with-lms) |
+| [Room EQ](https://github.com/nas963/lyrion-roomeq-plugin) | measure your room and correct it per channel through SqueezeDSP | [thread](https://forums.lyrion.org/forum/user-forums/3rd-party-software/1847485-announce-room-eq-measure-your-room-and-correct-it-through-squeezedsp) |
 
 Each plugin keeps its own `repo.xml` too, so existing installs need no change.
 
