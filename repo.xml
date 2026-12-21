@@ -37,6 +37,15 @@
       <url>https://github.com/nas963/lyrion-cast-nowplaying/releases/download/v0.7.5/CastNowPlaying-0.7.5.zip</url>
       <sha>35d0b99e069a9a2218e9e486c2335ad6c11ffd9a</sha>
     </plugin>
+    <plugin name="RoomEQ" version="0.1.1" target="unix" minTarget="9.0" maxTarget="*">
+      <title lang="EN">Room EQ</title>
+      <desc lang="EN">Measure the room response of a player (USB measurement microphone or a phone) and correct it per channel through SqueezeDSP.</desc>
+      <creator>nas963</creator>
+      <category>tools</category>
+      <link>https://github.com/nas963/lyrion-roomeq-plugin</link>
+      <url>https://github.com/nas963/lyrion-roomeq-plugin/releases/download/v0.1.1/RoomEQ-0.1.1.zip</url>
+      <sha>f3f9161f3b8ac3361a28696b0182bb527fb10c96</sha>
+    </plugin>
     <plugin name="UnifiedMusic" version="1.2.16" minTarget="8.0" maxTarget="*">
       <title lang="EN">Unified Music</title>
       <desc lang="EN">Unified search and daily mixes across the local library, Qobuz and TIDAL.</desc>
