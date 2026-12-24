@@ -4,7 +4,7 @@
     <title lang="EN">nas963 plugins</title>
   </details>
   <plugins>
-    <plugin name="AudioCD" version="1.7.15" target="unix" minTarget="8.0" maxTarget="*">
+    <plugin name="AudioCD" version="1.7.16" target="unix" minTarget="8.0" maxTarget="*">
       <title lang="EN">Audio CD</title>
       <title lang="SR">Audio CD</title>
       <desc lang="EN">Play and rip audio CDs from the server's optical drive.</desc>
@@ -12,10 +12,10 @@
       <creator>nas963</creator>
       <category>tools</category>
       <link>https://github.com/nas963/lyrion-cd-plugin</link>
-      <url>https://github.com/nas963/lyrion-cd-plugin/releases/download/v1.7.15/AudioCD-1.7.15.zip</url>
-      <sha>8456ee7b1043e0ea974b621a8385d653cb33ef27</sha>
+      <url>https://github.com/nas963/lyrion-cd-plugin/releases/download/v1.7.16/AudioCD-1.7.16.zip</url>
+      <sha>6c2ab2bfea23255be428a001e38ba59bcadd037e</sha>
     </plugin>
-    <plugin name="AudioIn" version="0.1.9" target="unix" minTarget="8.0" maxTarget="*">
+    <plugin name="AudioIn" version="0.1.10" target="unix" minTarget="8.0" maxTarget="*">
       <title lang="EN">Audio In</title>
       <title lang="SR">Audio ulaz</title>
       <desc lang="EN">Listen to and record an analog source (turntable, cassette, tuner...) connected to the server's sound card.</desc>
@@ -23,8 +23,8 @@
       <creator>nas963</creator>
       <category>tools</category>
       <link>https://github.com/nas963/lyrion-audioin-plugin</link>
-      <url>https://github.com/nas963/lyrion-audioin-plugin/releases/download/v0.1.9/AudioIn-0.1.9.zip</url>
-      <sha>0fac99a9746dfcfeebf62af6022e1ee4d02a9660</sha>
+      <url>https://github.com/nas963/lyrion-audioin-plugin/releases/download/v0.1.10/AudioIn-0.1.10.zip</url>
+      <sha>3c0061247c76f2fe7b13e6bc75db5f4cf55efd7f</sha>
     </plugin>
     <plugin name="CastNowPlaying" version="0.7.5" minTarget="8.0" maxTarget="*">
       <title lang="EN">Cast Now Playing</title>
@@ -66,7 +66,7 @@
       <url>https://github.com/nas963/lyrion-vumeter/releases/download/v0.2.4/VUMeter-0.2.4.zip</url>
       <sha>5fc0d9f470b04640784f747c6e05b59eeda4873b</sha>
     </plugin>
-    <plugin name="Waveform" version="0.6.10" target="unix|mac" minTarget="8.0" maxTarget="*">
+    <plugin name="Waveform" version="0.6.11" target="unix|mac" minTarget="8.0" maxTarget="*">
       <title lang="EN">Waveform</title>
       <title lang="SR">Talasni oblik</title>
       <desc lang="EN">Computes the waveform and the dynamic range (DR) of every track in the local library in the background (like Roon), so players and screens can show them as soon as a track starts.</desc>
@@ -74,8 +74,8 @@
       <creator>nas963</creator>
       <category>tools</category>
       <link>https://github.com/nas963/lyrion-waveform</link>
-      <url>https://github.com/nas963/lyrion-waveform/releases/download/v0.6.10/Waveform-0.6.10.zip</url>
-      <sha>b2f50f56a27fa2ff2541faf39f45b47e49028d88</sha>
+      <url>https://github.com/nas963/lyrion-waveform/releases/download/v0.6.11/Waveform-0.6.11.zip</url>
+      <sha>15078116f25a9e1d33aa9c56ca70296316711fcc</sha>
     </plugin>
   </plugins>
 </extensions>
