@@ -4,7 +4,7 @@
     <title lang="EN">nas963 plugins</title>
   </details>
   <plugins>
-    <plugin name="AudioCD" version="1.7.16" target="unix" minTarget="8.0" maxTarget="*">
+    <plugin name="AudioCD" version="1.7.17" target="unix" minTarget="8.0" maxTarget="*">
       <title lang="EN">Audio CD</title>
       <title lang="SR">Audio CD</title>
       <desc lang="EN">Play and rip audio CDs from the server's optical drive.</desc>
@@ -12,10 +12,10 @@
       <creator>nas963</creator>
       <category>tools</category>
       <link>https://github.com/nas963/lyrion-cd-plugin</link>
-      <url>https://github.com/nas963/lyrion-cd-plugin/releases/download/v1.7.16/AudioCD-1.7.16.zip</url>
-      <sha>6c2ab2bfea23255be428a001e38ba59bcadd037e</sha>
+      <url>https://github.com/nas963/lyrion-cd-plugin/releases/download/v1.7.17/AudioCD-1.7.17.zip</url>
+      <sha>12a6fadfed94d0a111099e8e2c1103d65d2c9d3b</sha>
     </plugin>
-    <plugin name="AudioIn" version="0.1.10" target="unix" minTarget="8.0" maxTarget="*">
+    <plugin name="AudioIn" version="0.1.11" target="unix" minTarget="8.0" maxTarget="*">
       <title lang="EN">Audio In</title>
       <title lang="SR">Audio ulaz</title>
       <desc lang="EN">Listen to and record an analog source (turntable, cassette, tuner...) connected to the server's sound card.</desc>
@@ -23,8 +23,8 @@
       <creator>nas963</creator>
       <category>tools</category>
       <link>https://github.com/nas963/lyrion-audioin-plugin</link>
-      <url>https://github.com/nas963/lyrion-audioin-plugin/releases/download/v0.1.10/AudioIn-0.1.10.zip</url>
-      <sha>3c0061247c76f2fe7b13e6bc75db5f4cf55efd7f</sha>
+      <url>https://github.com/nas963/lyrion-audioin-plugin/releases/download/v0.1.11/AudioIn-0.1.11.zip</url>
+      <sha>97f7b9a1520b4a8c73a61372c9484dcab39f01eb</sha>
     </plugin>
     <plugin name="CastNowPlaying" version="0.7.5" minTarget="8.0" maxTarget="*">
       <title lang="EN">Cast Now Playing</title>
@@ -46,16 +46,27 @@
       <url>https://github.com/nas963/lyrion-roomeq-plugin/releases/download/v0.1.2/RoomEQ-0.1.2.zip</url>
       <sha>228e15a50fc224ef7b1db5943a4fdbcf844d95ad</sha>
     </plugin>
-    <plugin name="UnifiedMusic" version="1.2.16" minTarget="8.0" maxTarget="*">
+    <plugin name="SignalPath" version="0.1.0" target="unix|mac" minTarget="8.0" maxTarget="*">
+      <title lang="EN">Signal Path</title>
+      <title lang="SR">Put signala</title>
+      <desc lang="EN">Shows in Material Skin what happens to the sound from the file to the DAC, step by step, with one verdict on the quality</desc>
+      <desc lang="SR">Prikazuje u Material Skin-u šta se dešava sa zvukom od fajla do DAC-a, korak po korak, sa jednom ocenom kvaliteta</desc>
+      <creator>nas963</creator>
+      <category>tools</category>
+      <link>https://github.com/nas963/lyrion-signal-path</link>
+      <url>https://github.com/nas963/lyrion-signal-path/releases/download/v0.1.0/SignalPath-0.1.0.zip</url>
+      <sha>3af0e0f49f936968182fa15261be9a9a18256d72</sha>
+    </plugin>
+    <plugin name="UnifiedMusic" version="1.2.17" minTarget="8.0" maxTarget="*">
       <title lang="EN">Unified Music</title>
       <desc lang="EN">Unified search and daily mixes across the local library, Qobuz and TIDAL.</desc>
       <creator>nas963</creator>
       <category>musicservices</category>
       <link>https://github.com/nas963/lyrion-unified-music</link>
-      <url>https://github.com/nas963/lyrion-unified-music/releases/download/v1.2.16/UnifiedMusic-1.2.16.zip</url>
-      <sha>b03fde6ff0b0e16f0c59d95c62fe281c81b60a61</sha>
+      <url>https://github.com/nas963/lyrion-unified-music/releases/download/v1.2.17/UnifiedMusic-1.2.17.zip</url>
+      <sha>518dcbf85fa4456809f29ada8d2a5eb30a32bbd8</sha>
     </plugin>
-    <plugin name="VUMeter" version="0.2.4" target="unix" minTarget="8.0" maxTarget="*">
+    <plugin name="VUMeter" version="0.2.5" target="unix" minTarget="8.0" maxTarget="*">
       <title lang="EN">VU Meter</title>
       <title lang="SR">VU metar</title>
       <desc lang="EN">VU meters for players running on this server (squeezelite), for every source: CD, library, Qobuz, TIDAL, radio. Shown in Material Skin and on the TV (Cast Now Playing), as analog needles or bars. Also records the waveform of streamed tracks for the Waveform plugin.</desc>
@@ -63,8 +74,8 @@
       <creator>nas963</creator>
       <category>tools</category>
       <link>https://github.com/nas963/lyrion-vumeter</link>
-      <url>https://github.com/nas963/lyrion-vumeter/releases/download/v0.2.4/VUMeter-0.2.4.zip</url>
-      <sha>5fc0d9f470b04640784f747c6e05b59eeda4873b</sha>
+      <url>https://github.com/nas963/lyrion-vumeter/releases/download/v0.2.5/VUMeter-0.2.5.zip</url>
+      <sha>52cba9ce4d0d026ef4bb98c93d632b61c8afa93d</sha>
     </plugin>
     <plugin name="Waveform" version="0.6.13" target="unix|mac" minTarget="8.0" maxTarget="*">
       <title lang="EN">Waveform</title>
