@@ -46,7 +46,7 @@
       <url>https://github.com/nas963/lyrion-roomeq-plugin/releases/download/v0.1.2/RoomEQ-0.1.2.zip</url>
       <sha>228e15a50fc224ef7b1db5943a4fdbcf844d95ad</sha>
     </plugin>
-    <plugin name="SignalPath" version="0.1.1" target="unix|mac" minTarget="8.0" maxTarget="*">
+    <plugin name="SignalPath" version="0.1.2" target="unix|mac" minTarget="8.0" maxTarget="*">
       <title lang="EN">Signal Path</title>
       <title lang="SR">Put signala</title>
       <desc lang="EN">Shows in Material Skin what happens to the sound from the file to the DAC, step by step, with one verdict on the quality</desc>
@@ -54,8 +54,8 @@
       <creator>nas963</creator>
       <category>tools</category>
       <link>https://github.com/nas963/lyrion-signal-path</link>
-      <url>https://github.com/nas963/lyrion-signal-path/releases/download/v0.1.1/SignalPath-0.1.1.zip</url>
-      <sha>8adb1e97a7f7f7b975598f97b4c100b10bc83e72</sha>
+      <url>https://github.com/nas963/lyrion-signal-path/releases/download/v0.1.2/SignalPath-0.1.2.zip</url>
+      <sha>ea4be6e7adc40483d7d67e348d56fd354927f638</sha>
     </plugin>
     <plugin name="UnifiedMusic" version="1.2.17" minTarget="8.0" maxTarget="*">
       <title lang="EN">Unified Music</title>
