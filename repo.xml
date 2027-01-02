@@ -26,7 +26,7 @@
       <url>https://github.com/nas963/lyrion-audioin-plugin/releases/download/v0.1.11/AudioIn-0.1.11.zip</url>
       <sha>97f7b9a1520b4a8c73a61372c9484dcab39f01eb</sha>
     </plugin>
-    <plugin name="CastNowPlaying" version="0.7.5" minTarget="8.0" maxTarget="*">
+    <plugin name="CastNowPlaying" version="0.7.6" minTarget="8.0" maxTarget="*">
       <title lang="EN">Cast Now Playing</title>
       <title lang="SR">Cast Now Playing</title>
       <desc lang="EN">Shows the now playing screen (cover, title, artist, album, progress) on Chromecast and Google Cast TVs.</desc>
@@ -34,8 +34,8 @@
       <creator>nas963</creator>
       <category>information</category>
       <link>https://github.com/nas963/lyrion-cast-nowplaying</link>
-      <url>https://github.com/nas963/lyrion-cast-nowplaying/releases/download/v0.7.5/CastNowPlaying-0.7.5.zip</url>
-      <sha>35d0b99e069a9a2218e9e486c2335ad6c11ffd9a</sha>
+      <url>https://github.com/nas963/lyrion-cast-nowplaying/releases/download/v0.7.6/CastNowPlaying-0.7.6.zip</url>
+      <sha>11bb80d23e8cb145703cbcaa4e38fd05c29c3586</sha>
     </plugin>
     <plugin name="RoomEQ" version="0.1.2" target="unix" minTarget="9.0" maxTarget="*">
       <title lang="EN">Room EQ</title>
@@ -77,7 +77,7 @@
       <url>https://github.com/nas963/lyrion-vumeter/releases/download/v0.2.5/VUMeter-0.2.5.zip</url>
       <sha>52cba9ce4d0d026ef4bb98c93d632b61c8afa93d</sha>
     </plugin>
-    <plugin name="Waveform" version="0.6.13" target="unix|mac" minTarget="8.0" maxTarget="*">
+    <plugin name="Waveform" version="0.6.14" target="unix|mac" minTarget="8.0" maxTarget="*">
       <title lang="EN">Waveform</title>
       <title lang="SR">Talasni oblik</title>
       <desc lang="EN">Computes the waveform and the dynamic range (DR) of every track in the local library in the background (like Roon), so players and screens can show them as soon as a track starts.</desc>
@@ -85,8 +85,8 @@
       <creator>nas963</creator>
       <category>tools</category>
       <link>https://github.com/nas963/lyrion-waveform</link>
-      <url>https://github.com/nas963/lyrion-waveform/releases/download/v0.6.13/Waveform-0.6.13.zip</url>
-      <sha>79b2c0dcd4d47c5d3d532bee117bbe88dca5d2cf</sha>
+      <url>https://github.com/nas963/lyrion-waveform/releases/download/v0.6.14/Waveform-0.6.14.zip</url>
+      <sha>9215553e65bb64294782f1e9b07aa11eba518194</sha>
     </plugin>
   </plugins>
 </extensions>
